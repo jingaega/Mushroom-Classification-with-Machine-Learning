@@ -1,0 +1,3 @@
+## Mushroom Classification with Machine Learning
+
+Built a machine learning model to classify mushrooms as edible or poisonous using the UCI Mushroom dataset. Performed data preprocessing (encoding categorical features, scaling, handling imbalance), exploratory data analysis (distribution plots, correlation heatmap), and implemented multiple classification algorithms including KNN, Naive Bayes, Decision Tree, and Random Forest. Evaluated performance using accuracy, precision, recall, F1-score, and confusion matrix to compare models. The project demonstrated skills in data preparation, model training, and evaluation with scikit-learn and visualization with Matplotlib/Seaborn.
